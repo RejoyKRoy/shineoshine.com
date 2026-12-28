@@ -2,17 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shineoshine.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://shineoshine.com/brass-polishing-chennai.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://shineoshine.com/silver-polishing-chennai.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://shineoshine.com/copper-polishing-chennai.html</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://shineoshine.com/kuthu-vilakku-polishing-chennai.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://shineoshine.com/terms.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-08-03</lastmod>
   </url>
   <url>
     <loc>https://shineoshine.com/privacy.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-08-03</lastmod>
   </url>
 </urlset>
