@@ -8,6 +8,10 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#102825">
 <link rel="canonical" href="https://shineoshine.com/">
+<link rel="alternate" hreflang="en" href="https://shineoshine.com/">
+<link rel="alternate" hreflang="ta" href="https://shineoshine.com/ta/">
+<link rel="alternate" hreflang="ml" href="https://shineoshine.com/ml/">
+<link rel="alternate" hreflang="x-default" href="https://shineoshine.com/">
 <meta property="og:title" content="Brass, Silver &amp; Copper Polishing in Chennai | Shine O Shine">
 <meta property="og:description" content="Brass, silver and copper polishing in Chennai with home pickup and delivery in about two weeks. 2-year shine guarantee. WhatsApp a photo for an estimate.">
 <meta property="og:url" content="https://shineoshine.com/">
@@ -107,6 +111,7 @@
 <body>
 
 <header id="header">
+  <div class="langbar"><div class="wrap"><nav class="langs" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="true">English</a><a href="/ta/" hreflang="ta" lang="ta">தமிழ்</a><a href="/ml/" hreflang="ml" lang="ml">മലയാളം</a></nav></div></div>
   <nav class="wrap">
     <div class="logo"><img width="120" height="120" src="/logo.jpg" alt="Shine O Shine seal">Shine O Shine</div>
     <div class="navlinks">
@@ -632,7 +637,7 @@
   igOverlay.addEventListener('click', closeIgDrawer);
   window.addEventListener('keydown', e => { if(e.key === 'Escape') closeIgDrawer(); });
   window.addEventListener('keydown', e => { if(e.key === 'Escape') closeMobileMenu(); });
-  window.addEventListener('resize', () => { if(window.innerWidth > 900) closeMobileMenu(); });
+  window.addEventListener('resize', () => { if(getComputedStyle(hamburger).display === 'none') closeMobileMenu(); });
 
   // FAQ accordion
   document.querySelectorAll('.faq-item').forEach(item => {

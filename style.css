@@ -535,3 +535,40 @@
   .page-body{ background:var(--forge-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:80px 0; }
   .navlinks{ gap:26px; }
   .faq-item.open .faq-a{ max-height:420px; }
+
+  /* ---------- LANGUAGES ---------- */
+  .langbar{ margin:-10px 0 12px; }
+  .langbar .wrap{ display:flex; justify-content:flex-end; }
+  .langs{ display:flex; gap:4px; font-size:13px; line-height:1.4; font-family:'Work Sans','Noto Sans Tamil','Noto Sans Malayalam',sans-serif; font-weight:500; }
+  .langs a{ padding:5px 10px; color:var(--silver-dim); border-radius:2px; }
+  .langs a:hover{ color:var(--brass); }
+  .langs a[aria-current]{ color:var(--brass); box-shadow:inset 0 -1px 0 var(--brass); }
+  header.scrolled .langbar{ margin:-6px 0 6px; }
+  :lang(ta),:lang(ml){ letter-spacing:0 !important; }
+  html:lang(ta){ --display:'Noto Serif Tamil',serif; --body:'Noto Sans Tamil',sans-serif; --mono:'Noto Sans Tamil',sans-serif; --tagline:'Noto Serif Tamil',serif; }
+  html:lang(ml){ --display:'Noto Serif Malayalam',serif; --body:'Noto Sans Malayalam',sans-serif; --mono:'Noto Sans Malayalam',sans-serif; --tagline:'Noto Serif Malayalam',serif; }
+  html:is(:lang(ta),:lang(ml)) body{ font-weight:400; line-height:1.75; }
+  html:is(:lang(ta),:lang(ml)) :is(.hero h1,.page-hero h1){ font-size:clamp(27px,3.3vw,42px); line-height:1.35; }
+  html:is(:lang(ta),:lang(ml)) :is(h2,.section-head h2,.prose h2,.contact h2){ font-size:clamp(23px,2.6vw,33px); line-height:1.4; }
+  html:is(:lang(ta),:lang(ml)) :is(em,.brand-tagline,.ig-sub){ font-style:normal; }
+  html:is(:lang(ta),:lang(ml)) .btn{ white-space:normal; text-align:center; }
+  html:is(:lang(ta),:lang(ml)) .metric .num{ font-size:19px; }
+  html:is(:lang(ta),:lang(ml)) .guarantee-seal-text .yrs{ font-size:27px; line-height:1.3; }
+  html:is(:lang(ta),:lang(ml)) .faq-item.open .faq-a{ max-height:640px; }
+  html:is(:lang(ta),:lang(ml)) .foot-col a{ max-width:240px; }
+  @media (max-width:1279px){
+    html:is(:lang(ta),:lang(ml)) :is(.navlinks,.navcta){ display:none; }
+    html:is(:lang(ta),:lang(ml)) .hamburger{ display:flex; }
+  }
+  @media (min-width:901px) and (max-width:1279px){ html:is(:lang(ta),:lang(ml)) .mobile-menu{ display:flex; } }
+  @media (min-width:1280px){
+    html:is(:lang(ta),:lang(ml)) .navlinks{ gap:18px; }
+    html:is(:lang(ta),:lang(ml)) .navcta .btn-ghost{ display:none; }
+  }
+  @media (max-width:480px){ .hero{ padding-top:146px; } }
+  html:is(:lang(ta),:lang(ml)) :is(.about h2,.guarantee h2){ margin-bottom:16px; }
+  html:lang(ta) .navlinks{ gap:15px; }
+  html:lang(ta) .navlinks a{ font-size:11.5px; }
+  html:lang(ta) .navcta .btn{ padding:12px 16px; font-size:12px; }
+  @media (max-width:1179px){ .navlinks,.navcta{ display:none; } .hamburger{ display:flex; } }
+  @media (min-width:901px) and (max-width:1179px){ .mobile-menu{ display:flex; } }
