@@ -573,3 +573,18 @@
   @media (max-width:1179px){ .navlinks,.navcta{ display:none; } .hamburger{ display:flex; } }
   @media (min-width:901px) and (max-width:1179px){ .mobile-menu{ display:flex; } }
   .mobile-menu a.btn-solid, .mobile-menu a.btn-solid:hover{ color:var(--forge); }
+
+  /* ---------- BEFORE / AFTER PHOTOS ---------- */
+  .ba{ margin:32px 0 36px; }
+  .ba-pair{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .ba-shot{ position:relative; border:1px solid var(--line); border-radius:3px; overflow:hidden; }
+  .ba-shot img{ display:block; width:100%; height:auto; }
+  .ba-tag{
+    position:absolute; top:10px; left:10px; padding:5px 10px; border-radius:2px;
+    font-family:var(--mono); font-size:11px; letter-spacing:0.05em; text-transform:uppercase;
+  }
+  .ba-before{ background:rgba(16,40,37,0.85); color:var(--silver); }
+  .ba-after{ background:var(--brass); color:var(--forge); }
+  .ba figcaption{ margin-top:12px; font-size:14px; line-height:1.6; color:var(--silver-dim); }
+  .gt-photo{ display:block; object-fit:cover; }
+  @media (max-width:640px){ .ba-wide{ grid-template-columns:1fr; } }
