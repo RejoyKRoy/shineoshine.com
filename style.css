@@ -588,3 +588,22 @@
   .ba figcaption{ margin-top:12px; font-size:14px; line-height:1.6; color:var(--silver-dim); }
   .gt-photo{ display:block; object-fit:cover; }
   @media (max-width:640px){ .ba-wide{ grid-template-columns:1fr; } }
+
+  /* ---------- LACQUER VS PU TABLE ---------- */
+  .cmp{ width:100%; max-width:860px; border-collapse:collapse; table-layout:fixed; font-size:15px; line-height:1.5; }
+  .cmp th,.cmp td{ padding:16px 18px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+  .cmp thead th{ font-weight:500; color:var(--silver-dim); }
+  .cmp thead th.win{ background:var(--brass); color:var(--forge); font-weight:600; }
+  .cmp tbody th{ font-weight:500; color:var(--brass); }
+  .cmp td.no{ color:var(--silver-dim); }
+  .cmp td.yes{ color:var(--silver); font-weight:500; background:rgba(200,171,99,0.10); }
+  .cmp thead td,.cmp thead th:first-child{ width:24%; }
+  .prose .cmp-note,.cmp-note{ margin:14px 0 24px; font-size:13.5px; line-height:1.6; color:var(--silver-dim); max-width:760px; }
+  @media (max-width:640px){ .cmp{ font-size:13.5px; } .cmp th,.cmp td{ padding:12px 9px; overflow-wrap:break-word; } }
+  @media (max-width:640px){
+    .cmp:is(:lang(ta),:lang(ml)),.cmp:is(:lang(ta),:lang(ml)) :is(thead,tbody){ display:block; }
+    .cmp:is(:lang(ta),:lang(ml)) tr{ display:grid; grid-template-columns:1fr 1fr; }
+    .cmp:is(:lang(ta),:lang(ml)) thead td{ display:none; }
+    .cmp:is(:lang(ta),:lang(ml)) thead th{ width:auto; }
+    .cmp:is(:lang(ta),:lang(ml)) tbody th{ grid-column:1 / -1; border-bottom:0; padding-bottom:2px; }
+  }
